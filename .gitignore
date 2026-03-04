@@ -1,0 +1,61 @@
+# Compiled files (скомпилированные файлы)
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+
+# Task Manager specific (специфичные для вашего проекта)
+tasks.dat
+taskmanager.exe
+taskmanager
+taskmanager.out
+
+# IDE files (файлы редакторов кода)
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.code-workspace
+
+# Build directories (папки сборки)
+build/
+bin/
+obj/
+Debug/
+Release/
+*.dSYM/
+
+# Logs and temporary files (логи и временные файлы)
+*.log
+*.tmp
+*.temp
+*.cache
+
+# Backup files (бэкапы)
+*.bak
+*.backup
+
+# Windows specific (специфичные для Windows)
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux specific (специфичные для Linux)
+*.swp
+*.swo
+*~
+
+# macOS specific (специфичные для macOS)
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
